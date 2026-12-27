@@ -1,120 +1,42 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>اختبار الهبل المجمع (الأجزاء 1 - 4)</title>
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#6848ef"><title>اختبار الهبل | النسخة الشاملة</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-blobs" aria-hidden="true">
-    <span class="blob b1"></span>
-    <span class="blob b2"></span>
-    <span class="blob b3"></span>
-  </div>
-
-  <header class="topbar">
-    <div class="brand">
-      <div class="logo-badge">🤪</div>
-      <div>
-        <h1>اختبار الهبل المجمع</h1>
-        <p class="subtitle">تجميع الأجزاء 1–4 بترتيب جديد</p>
-      </div>
-    </div>
-    <div class="hud">
-      <div class="pill" id="scorePill">النقاط: <span>0</span></div>
-      <div class="pill lives" id="livesPill">القلوب: <span>❤️❤️❤️</span></div>
-      <button class="btn ghost" id="soundBtn" type="button" title="الصوت">🔊</button>
-      <button class="btn primary" id="aboutBtn" type="button">عن اللعبة</button>
-    </div>
-  </header>
-
-  <main class="container">
-    <section class="card start-screen" id="startScreen">
-      <div class="hero-anim">🎭</div>
-      <h2>جاهز تختبر ذكاءك... ولا هبلك؟</h2>
-      <p>
-        جمعنا لك روح الألغاز والخداعات من الأجزاء الأربعة في تجربة واحدة سريعة، بألوان زاهية،
-        حركات ناعمة، وترتيب مختلف في كل جولة.
-      </p>
-      <div class="actions">
-        <button class="btn cta" id="startBtn" type="button">ابدأ التحدي الآن</button>
-        <button class="btn ghost" id="shuffleStartBtn" type="button">خلط ترتيب جديد</button>
-      </div>
-      <div class="best-row">
-        <span>أعلى نتيجة محفوظة: <strong id="bestScoreText">0</strong></span>
-        <span>•</span>
-        <span>المطور: <strong>معاذ محمد عبد النبي</strong></span>
-      </div>
-    </section>
-
-    <section class="card game-screen hidden" id="gameScreen">
-      <div class="progress-wrap">
-        <div class="progress-meta">
-          <span id="stageLabel">المرحلة 1 / 20</span>
-          <span id="partTag" class="tag">الجزء 3</span>
-        </div>
-        <div class="progress-bar">
-          <div class="progress-fill" id="progressFill"></div>
-        </div>
-      </div>
-
-      <div class="question-box pop-in" id="questionBox">
-        <h2 id="questionTitle">السؤال</h2>
-        <p id="questionHint" class="hint"></p>
-        <div class="stage-canvas" id="stageCanvas"></div>
-        <div class="options-grid" id="optionsGrid"></div>
-      </div>
-
-      <div class="feedback-bar" id="feedbackBar" aria-live="polite"></div>
-    </section>
-
-    <section class="card end-screen hidden" id="endScreen">
-      <div class="hero-anim" id="endEmoji">🏆</div>
-      <h2 id="endTitle">انتهت الجولة!</h2>
-      <p id="endSummary"></p>
-      <div class="stats-grid">
-        <div class="stat">
-          <span class="stat-num" id="finalScore">0</span>
-          <span class="stat-label">النقاط</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num" id="finalSolved">0</span>
-          <span class="stat-label">ألغاز محلولة</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num" id="finalBest">0</span>
-          <span class="stat-label">الأعلى</span>
-        </div>
-      </div>
-      <div class="actions">
-        <button class="btn cta" id="replayBtn" type="button">العب بترتيب مختلف</button>
-        <button class="btn ghost" id="aboutFromEndBtn" type="button">عن اللعبة</button>
-      </div>
-    </section>
-  </main>
-
-  <div class="modal hidden" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
-    <div class="modal-backdrop" id="closeModalBackdrop"></div>
-    <div class="modal-card pop-in">
-      <div class="modal-head">
-        <h2 id="aboutTitle">عن اللعبة</h2>
-        <button class="icon-btn" id="closeModalBtn" type="button" aria-label="إغلاق">✕</button>
-      </div>
-      <div class="modal-body">
-        <p>
-          <strong>اختبار الهبل المجمع</strong> لعبة ألغاز كوميدية تفاعلية مستوحاة من سلسلة اختبار الهبل
-          بأجزائها الأربعة، مع إعادة ترتيب المراحل وإضافة مؤثرات صوتية وحركية تعمل بالكامل محليًا.
-        </p>
-        <div class="credit-box">
-          <div><span>المطور:</span> <strong>معاذ محمد عبد النبي</strong></div>
-          <div><span>التقنيات:</span> HTML5, CSS3, JavaScript, Web Audio API</div>
-          <div><span>النسخة:</span> 1.0 (Mega Edition)</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script src="game.js"></script>
-</body>
-</html>
+<div class="ambient a1"></div><div class="ambient a2"></div><div class="ambient a3"></div>
+<header class="topbar"><div class="brand"><span class="logo">🤪</span><span>اختبار الهبل</span></div><button id="soundBtn" class="sound" title="تشغيل أو إيقاف الصوت">🔊</button></header>
+<main class="wrap">
+<section id="home" class="screen active">
+ <div class="hero-card">
+  <div class="floating brain">🧠</div><div class="pill">النسخة الشاملة • 4 عوالم</div>
+  <h1>اختبار <span>الهبل!</span></h1><p class="lead">فاكر نفسك ذكي؟ ورّينا شطارتك في ألغاز مش على البال!</p>
+  <div class="hero-buttons"><button class="btn primary" id="playBtn">ابدأ التحدي <span>🚀</span></button><button class="btn ghost" id="aboutBtn">عن اللعبة ℹ️</button></div>
+  <div class="feature-row"><div><b>30</b><small>لغز أصلي</small></div><div><b>4</b><small>عوالم</small></div><div><b>∞</b><small>ضحك وتفكير</small></div></div>
+ </div>
+ <div class="home-note">💡 مش كل إجابة هتكون منطقية... جرّب تفكر بطريقة مختلفة!</div>
+</section>
+<section id="game" class="screen">
+ <div class="game-head"><button class="small-btn" id="homeBtn">⌂ الرئيسية</button><div class="progress-label" id="progressLabel">السؤال 1 من 30</div><div class="hearts" id="hearts">❤️❤️❤️</div></div>
+ <div class="progress"><div id="progressFill"></div></div>
+ <div class="world-tag" id="worldTag">🌈 عالم التفكير</div>
+ <article class="question-card">
+  <div class="question-emoji" id="qEmoji">🤔</div><h2 id="question">...</h2><p id="instruction">اختار الإجابة الصح</p>
+  <div id="answerArea" class="answers"></div>
+  <div id="feedback" class="feedback" aria-live="polite"></div>
+  <div class="card-bottom"><button class="hint-btn" id="hintBtn">💡 تلميح</button><span id="scoreText">⭐ 0 نقطة</span></div>
+ </article>
+ <button class="btn next-btn" id="nextBtn" disabled>السؤال التالي ←</button>
+</section>
+<section id="result" class="screen">
+ <div class="result-card"><div class="trophy">🏆</div><p class="pill">خلصت التحدي!</p><h2 id="resultTitle">برافو عليك!</h2><p id="resultMessage"></p><div class="final-score"><strong id="finalScore">0</strong><small>نقطة</small></div><button class="btn primary" id="againBtn">العب من جديد 🔄</button><button class="btn ghost" id="resultHomeBtn">الرئيسية</button></div>
+</section>
+<section id="about" class="screen">
+ <div class="about-card"><div class="about-icon">🎮</div><p class="pill">معلومات اللعبة</p><h2>عن اختبار الهبل</h2><p>لعبة ألغاز خفيفة ومسلية، بتجمع بين سرعة الملاحظة والتفكير خارج الصندوق. كل عالم فيه تحديات مختلفة، ومش لازم دايمًا تختار أول إجابة تيجي في بالك!</p><div class="developer"><span>👨‍💻</span><div><small>تطوير وبرمجة</small><strong>معاذ محمد عبد النبي</strong></div></div><button class="btn primary" id="aboutPlayBtn">خلينا نلعب 🎉</button><button class="btn ghost" id="aboutHomeBtn">رجوع</button></div>
+</section>
+</main>
+<footer>صُنعت بحماس ❤️ • لعبة مستقلة بألغاز أصلية</footer>
+<script src="script.js"></script>
+</body></html>
